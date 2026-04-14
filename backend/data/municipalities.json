@@ -1,1 +1,382 @@
-[]
+[
+  {
+    "id": "hokkaido-shibetsu",
+    "name": "標津町",
+    "prefecture": "北海道",
+    "region": "北海道",
+    "population": 5800,
+    "hunting": {
+      "license_support": {
+        "available": true,
+        "subsidy_amount": 30000,
+        "target_license_types": ["第一種銃猟免許", "わな猟免許"],
+        "notes": "試験手数料・講習受講料の全額補助。年度内1回限り。"
+      },
+      "hunter_association": {
+        "exists": true,
+        "name": "標津町猟友会",
+        "member_count_approx": 45
+      },
+      "hunting_area_notes": "知床半島に近接する広大な森林地帯。エゾシカの個体数が多く、道内でも有数のハンター活動エリア。",
+      "target_animals": ["エゾシカ", "ヒグマ", "エゾタヌキ"],
+      "game_meat_activity": {
+        "exists": true,
+        "notes": "エゾシカの地域ブランド『標津シカ』として道の駅や飲食店で販売。解体処理施設あり。"
+      }
+    },
+    "migration_support": {
+      "relocation_subsidy": true,
+      "housing_support": true,
+      "notes": "移住支援金：単身60万円、世帯100万円。空き家バンク制度あり。農業・漁業就業者向け追加補助あり。"
+    },
+    "childcare": {
+      "fertility_treatment_support": true,
+      "subsidy_amount": 300000,
+      "childcare_fee_reduction": true,
+      "notes": "第3子以降の保育料無償。子育て支援センター常設。小中学校の給食費無償化実施中。"
+    },
+    "tags": ["北海道", "エゾシカ", "ジビエ", "移住支援", "農業", "漁業", "子育て支援"]
+  },
+  {
+    "id": "iwate-ichinoseki",
+    "name": "一関市",
+    "prefecture": "岩手県",
+    "region": "東北",
+    "population": 112000,
+    "hunting": {
+      "license_support": {
+        "available": true,
+        "subsidy_amount": 20000,
+        "target_license_types": ["第一種銃猟免許", "第二種銃猟免許", "わな猟免許"],
+        "notes": "試験受験料・狩猟税の一部補助。新規取得者優先。"
+      },
+      "hunter_association": {
+        "exists": true,
+        "name": "一関市猟友会",
+        "member_count_approx": 180
+      },
+      "hunting_area_notes": "北上山地の豊かな森林。ニホンジカ・イノシシの農業被害対策として積極的に捕獲従事者を募集。",
+      "target_animals": ["ニホンジカ", "イノシシ", "ツキノワグマ", "カモ類"],
+      "game_meat_activity": {
+        "exists": true,
+        "notes": "地元レストランとの連携でジビエ料理を提供。市内の食肉加工施設でパック販売も実施。"
+      }
+    },
+    "migration_support": {
+      "relocation_subsidy": true,
+      "housing_support": true,
+      "notes": "UIターン移住者向け奨励金最大100万円。市内中心部・農村部どちらも対応可。テレワーク移住者向け補助あり。"
+    },
+    "childcare": {
+      "fertility_treatment_support": true,
+      "subsidy_amount": 200000,
+      "childcare_fee_reduction": true,
+      "notes": "不妊治療費の自己負担分を上限20万円まで補助。第2子以降の保育料50%減額。"
+    },
+    "tags": ["岩手県", "東北", "ニホンジカ", "イノシシ", "ジビエ", "テレワーク移住", "子育て支援"]
+  },
+  {
+    "id": "nagano-oshika",
+    "name": "大鹿村",
+    "prefecture": "長野県",
+    "region": "中部",
+    "population": 950,
+    "hunting": {
+      "license_support": {
+        "available": true,
+        "subsidy_amount": 50000,
+        "target_license_types": ["わな猟免許", "第一種銃猟免許"],
+        "notes": "免許取得費用の全額補助に加え、罠・銃器購入費補助（上限3万円）あり。"
+      },
+      "hunter_association": {
+        "exists": true,
+        "name": "大鹿村猟友会",
+        "member_count_approx": 22
+      },
+      "hunting_area_notes": "南アルプス山麓に位置し、ニホンジカによる森林・農地被害が深刻。村を挙げて捕獲活動を支援。",
+      "target_animals": ["ニホンジカ", "イノシシ", "ニホンザル"],
+      "game_meat_activity": {
+        "exists": true,
+        "notes": "村内で鹿肉加工・販売。『大鹿ジビエ』ブランドを展開。観光客向けジビエバーガーが人気。"
+      }
+    },
+    "migration_support": {
+      "relocation_subsidy": true,
+      "housing_support": true,
+      "notes": "移住定住補助金：世帯150万円（子ども1人あたり30万円加算）。廃校を活用したコワーキングスペースあり。"
+    },
+    "childcare": {
+      "fertility_treatment_support": false,
+      "subsidy_amount": 0,
+      "childcare_fee_reduction": true,
+      "notes": "全ての子どもの保育料無償。小中学校統合で少人数教育を実施。"
+    },
+    "tags": ["長野県", "南アルプス", "ニホンジカ", "ジビエ", "山村", "過疎地域", "移住支援"]
+  },
+  {
+    "id": "hyogo-yabu",
+    "name": "養父市",
+    "prefecture": "兵庫県",
+    "region": "近畿",
+    "population": 22000,
+    "hunting": {
+      "license_support": {
+        "available": true,
+        "subsidy_amount": 25000,
+        "target_license_types": ["わな猟免許", "第一種銃猟免許"],
+        "notes": "狩猟免許取得費用補助（受験料・講習料）。猟銃等取扱講習会費用も補助対象。"
+      },
+      "hunter_association": {
+        "exists": true,
+        "name": "養父市猟友会",
+        "member_count_approx": 95
+      },
+      "hunting_area_notes": "兵庫県北部の山間地。イノシシ・ニホンジカの農業被害が多く、国家戦略特区として農業改革とセットで取り組む。",
+      "target_animals": ["イノシシ", "ニホンジカ", "ツキノワグマ"],
+      "game_meat_activity": {
+        "exists": true,
+        "notes": "市内の食肉処理加工施設でジビエ加工。飲食店・道の駅での提供に加え、ネット通販も展開。"
+      }
+    },
+    "migration_support": {
+      "relocation_subsidy": true,
+      "housing_support": true,
+      "notes": "移住奨励金：単身30万円、夫婦50万円、子ども1人ごとに10万円加算。農業研修・就農支援制度充実。"
+    },
+    "childcare": {
+      "fertility_treatment_support": true,
+      "subsidy_amount": 150000,
+      "childcare_fee_reduction": true,
+      "notes": "中学校卒業まで医療費無償。保育料の第2子半額、第3子以降無償。放課後児童クラブ充実。"
+    },
+    "tags": ["兵庫県", "国家戦略特区", "イノシシ", "ジビエ", "農業移住", "子育て支援"]
+  },
+  {
+    "id": "kochi-niyodogawa",
+    "name": "仁淀川町",
+    "prefecture": "高知県",
+    "region": "四国",
+    "population": 4200,
+    "hunting": {
+      "license_support": {
+        "available": true,
+        "subsidy_amount": 40000,
+        "target_license_types": ["わな猟免許", "第一種銃猟免許"],
+        "notes": "免許取得費用全額補助。猟具（わな）購入費補助（上限5万円）。鳥獣被害対策実施隊への参加奨励金あり。"
+      },
+      "hunter_association": {
+        "exists": true,
+        "name": "仁淀川町猟友会",
+        "member_count_approx": 55
+      },
+      "hunting_area_notes": "四国山地の奥地。仁淀川源流域の豊かな自然環境。イノシシ・シカ被害が深刻で新規ハンター育成に注力。",
+      "target_animals": ["イノシシ", "ニホンジカ", "アナグマ"],
+      "game_meat_activity": {
+        "exists": true,
+        "notes": "仁淀川ジビエブランドとして猪肉・鹿肉を加工販売。町内レストランや通販で提供。"
+      }
+    },
+    "migration_support": {
+      "relocation_subsidy": true,
+      "housing_support": true,
+      "notes": "移住支援金：単身60万円、世帯100万円（テレワーク移住者は別途20万円加算）。空き家リノベーション費用補助あり。"
+    },
+    "childcare": {
+      "fertility_treatment_support": true,
+      "subsidy_amount": 250000,
+      "childcare_fee_reduction": true,
+      "notes": "不妊治療費上限25万円補助。18歳まで医療費無償。保育所・放課後児童クラブ無料。"
+    },
+    "tags": ["高知県", "四国", "仁淀川", "イノシシ", "ジビエ", "移住支援", "テレワーク", "子育て支援"]
+  },
+  {
+    "id": "miyazaki-kobayashi",
+    "name": "小林市",
+    "prefecture": "宮崎県",
+    "region": "九州",
+    "population": 43000,
+    "hunting": {
+      "license_support": {
+        "available": true,
+        "subsidy_amount": 20000,
+        "target_license_types": ["わな猟免許", "第一種銃猟免許"],
+        "notes": "受験料・講習費補助。鳥獣被害対策実施隊員は猟具購入補助（上限2万円）も対象。"
+      },
+      "hunter_association": {
+        "exists": true,
+        "name": "小林市猟友会",
+        "member_count_approx": 120
+      },
+      "hunting_area_notes": "霧島連山の山麓。イノシシ・シカ・キョンなどの農業被害対策が市の重要課題。ベテランハンターによる指導体制あり。",
+      "target_animals": ["イノシシ", "ニホンジカ", "カラス", "カモ類"],
+      "game_meat_activity": {
+        "exists": true,
+        "notes": "市内の食肉処理施設でジビエ加工。道の駅『ゆ～ぱるのじり』でのジビエ料理提供が人気。"
+      }
+    },
+    "migration_support": {
+      "relocation_subsidy": true,
+      "housing_support": false,
+      "notes": "UIターン移住支援金：単身60万円、世帯100万円。農業就農者への別途補助あり。市独自の移住相談窓口常設。"
+    },
+    "childcare": {
+      "fertility_treatment_support": true,
+      "subsidy_amount": 200000,
+      "childcare_fee_reduction": true,
+      "notes": "不妊治療費補助（上限20万円）。第3子以降の保育料無償。子ども医療費を高校卒業まで無償化。"
+    },
+    "tags": ["宮崎県", "九州", "霧島", "イノシシ", "ジビエ", "農業移住", "子育て支援"]
+  },
+  {
+    "id": "akita-nikaho",
+    "name": "にかほ市",
+    "prefecture": "秋田県",
+    "region": "東北",
+    "population": 24000,
+    "hunting": {
+      "license_support": {
+        "available": true,
+        "subsidy_amount": 15000,
+        "target_license_types": ["第一種銃猟免許", "わな猟免許"],
+        "notes": "狩猟免許試験受験料の全額補助。猟銃所持許可申請費用の一部補助あり。"
+      },
+      "hunter_association": {
+        "exists": true,
+        "name": "にかほ市猟友会",
+        "member_count_approx": 70
+      },
+      "hunting_area_notes": "鳥海山麓の豊かな森林地帯。ツキノワグマ・ニホンジカの出没が増加。秋田犬を活用した伝統的な猟の継承にも取り組む。",
+      "target_animals": ["ツキノワグマ", "ニホンジカ", "カモ類", "ヤマドリ"],
+      "game_meat_activity": {
+        "exists": false,
+        "notes": ""
+      }
+    },
+    "migration_support": {
+      "relocation_subsidy": true,
+      "housing_support": true,
+      "notes": "移住支援金最大100万円。空き家バンク登録物件へのリフォーム補助（上限50万円）あり。風力発電関連産業への就業支援も充実。"
+    },
+    "childcare": {
+      "fertility_treatment_support": true,
+      "subsidy_amount": 100000,
+      "childcare_fee_reduction": true,
+      "notes": "不妊治療費補助（上限10万円）。高校卒業まで医療費無償。放課後学習支援充実。"
+    },
+    "tags": ["秋田県", "東北", "鳥海山", "ツキノワグマ", "伝統猟", "移住支援", "再生可能エネルギー"]
+  },
+  {
+    "id": "shimane-ohnan",
+    "name": "邑南町",
+    "prefecture": "島根県",
+    "region": "中国",
+    "population": 9500,
+    "hunting": {
+      "license_support": {
+        "available": true,
+        "subsidy_amount": 35000,
+        "target_license_types": ["わな猟免許", "第一種銃猟免許"],
+        "notes": "免許取得費全額補助（上限3.5万円）。被害対策実施隊参加者には罠の無償貸出あり。"
+      },
+      "hunter_association": {
+        "exists": true,
+        "name": "邑南町猟友会",
+        "member_count_approx": 65
+      },
+      "hunting_area_notes": "中国山地の山間地。農業への獣害（イノシシ・シカ）が深刻で、担い手育成を町の重点施策に位置づけ。",
+      "target_animals": ["イノシシ", "ニホンジカ", "ツキノワグマ"],
+      "game_meat_activity": {
+        "exists": true,
+        "notes": "町の6次産業化の一環としてジビエ加工施設を整備。『A級グルメ』まちづくり構想の中でジビエ料理を推進。"
+      }
+    },
+    "migration_support": {
+      "relocation_subsidy": true,
+      "housing_support": true,
+      "notes": "移住支援金：世帯100万円（子ども加算あり）。農業・福祉・教育分野の就業者向け独自補助あり。お試し移住体験も実施。"
+    },
+    "childcare": {
+      "fertility_treatment_support": true,
+      "subsidy_amount": 200000,
+      "childcare_fee_reduction": true,
+      "notes": "不妊治療費上限20万円補助。第2子以降の保育料無償。高校卒業まで医療費無償。"
+    },
+    "tags": ["島根県", "中国地方", "中国山地", "イノシシ", "ジビエ", "A級グルメ", "農業移住", "子育て支援"]
+  },
+  {
+    "id": "nagano-nozawaonsen",
+    "name": "野沢温泉村",
+    "prefecture": "長野県",
+    "region": "中部",
+    "population": 3200,
+    "hunting": {
+      "license_support": {
+        "available": false,
+        "subsidy_amount": 0,
+        "target_license_types": [],
+        "notes": "現在、免許取得補助制度なし。近隣市町村の猟友会と連携して捕獲活動を実施。"
+      },
+      "hunter_association": {
+        "exists": true,
+        "name": "野沢温泉村猟友会",
+        "member_count_approx": 18
+      },
+      "hunting_area_notes": "志賀高原に近い山岳地帯。スキーリゾートとしての観光資源保護のため、ニホンジカ・イノシシの個体数管理が課題。",
+      "target_animals": ["ニホンジカ", "イノシシ", "ニホンカモシカ（保護対象・調査のみ）"],
+      "game_meat_activity": {
+        "exists": true,
+        "notes": "温泉旅館・スキー場レストランでジビエメニューを提供。冬季の観光客向けにジビエ鍋が人気。"
+      }
+    },
+    "migration_support": {
+      "relocation_subsidy": true,
+      "housing_support": true,
+      "notes": "移住奨励金：単身30万円、世帯50万円。空き家バンク紹介あり。スキーインストラクター・観光業での就業支援あり。"
+    },
+    "childcare": {
+      "fertility_treatment_support": false,
+      "subsidy_amount": 0,
+      "childcare_fee_reduction": true,
+      "notes": "保育料全額村負担。中学卒業まで医療費無償。少人数教育の小学校・中学校あり。"
+    },
+    "tags": ["長野県", "温泉", "スキーリゾート", "ニホンジカ", "ジビエ", "観光業移住", "山村"]
+  },
+  {
+    "id": "hokkaido-shintoku",
+    "name": "新得町",
+    "prefecture": "北海道",
+    "region": "北海道",
+    "population": 5600,
+    "hunting": {
+      "license_support": {
+        "available": true,
+        "subsidy_amount": 30000,
+        "target_license_types": ["第一種銃猟免許", "わな猟免許"],
+        "notes": "新規ハンター向けに免許取得費全額補助。猟銃安全射撃講習費も補助対象。"
+      },
+      "hunter_association": {
+        "exists": true,
+        "name": "新得町猟友会",
+        "member_count_approx": 55
+      },
+      "hunting_area_notes": "十勝平野と日高山脈の接点に位置。エゾシカの生息密度が高く道内有数のハンタースポット。国立公園隣接エリアでの管理捕獲も実施。",
+      "target_animals": ["エゾシカ", "エゾタヌキ", "エゾキツネ", "ヒグマ"],
+      "game_meat_activity": {
+        "exists": true,
+        "notes": "新得そばとのコラボ『ジビエそば』が名物。エゾシカ肉の燻製・ソーセージを製造販売。フランス料理シェフとの連携商品も展開。"
+      }
+    },
+    "migration_support": {
+      "relocation_subsidy": true,
+      "housing_support": true,
+      "notes": "移住支援金：単身60万円、世帯100万円。酪農・農業研修制度充実。新得そば農家体験ツアーから移住につながる事例多数。"
+    },
+    "childcare": {
+      "fertility_treatment_support": true,
+      "subsidy_amount": 150000,
+      "childcare_fee_reduction": true,
+      "notes": "不妊治療費補助（上限15万円）。保育料第2子半額、第3子以降無償。中学卒業まで医療費無償。"
+    },
+    "tags": ["北海道", "十勝", "エゾシカ", "ジビエ", "そば", "酪農", "農業移住", "子育て支援"]
+  }
+]
