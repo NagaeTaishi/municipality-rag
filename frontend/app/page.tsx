@@ -16,9 +16,15 @@ export default function Home() {
 
   async function buildIndex() {
     setLoading(true);
-    await fetch(`${API}/index`, { method: "POST" });
-    setIndexed(true);
-    setLoading(false);
+    try {
+      const res = await fetch(`${API}/index`, { method: "POST" });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      setIndexed(true);
+    } catch (e) {
+      alert(`インデックス構築に失敗しました: ${e}`);
+    } finally {
+      setLoading(false);
+    }
   }
 
   async function send() {
