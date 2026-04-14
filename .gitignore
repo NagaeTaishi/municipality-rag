@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 .next/
 node_modules/
+.claude/
