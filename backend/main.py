@@ -1,5 +1,7 @@
-import json, os
+import json, os, traceback
+from dotenv import load_dotenv
 from fastapi import FastAPI
+from fastapi.responses import JSONResponse
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from openai import OpenAI
@@ -14,9 +16,12 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-ai = OpenAI(api_key=os.environ["OPENAI_API_KEY"])
+def get_openai():
+    load_dotenv(override=True)
+    return OpenAI(api_key=os.environ["OPENAI_API_KEY"])
 
 def get_conn():
+    load_dotenv(override=True)
     conn = psycopg2.connect(os.environ["DATABASE_URL"])
     register_vector(conn)
     return conn
@@ -51,29 +56,32 @@ def to_text(m: dict) -> str:
 # ---------- インデックス構築 ----------
 @app.post("/index")
 def build_index():
-    with open("data/municipalities.json") as f:
-        data = json.load(f)
+    try:
+        with open("data/municipalities.json") as f:
+            data = json.load(f)
 
-    conn = get_conn()
-    cur = conn.cursor()
-    for m in data:
-        text = to_text(m)
-        vec = ai.embeddings.create(
-            input=text, model="text-embedding-3-small"
-        ).data[0].embedding
+        conn = get_conn()
+        cur = conn.cursor()
+        for m in data:
+            text = to_text(m)
+            vec = get_openai().embeddings.create(
+                input=text, model="text-embedding-3-small"
+            ).data[0].embedding
 
-        cur.execute("""
-            INSERT INTO municipalities (id, name, prefecture, content, embedding, metadata)
-            VALUES (%s,%s,%s,%s,%s,%s)
-            ON CONFLICT (id) DO UPDATE
-              SET content=EXCLUDED.content,
-                  embedding=EXCLUDED.embedding,
-                  metadata=EXCLUDED.metadata
-        """, (m["id"], m["name"], m["prefecture"], text, vec, json.dumps(m)))
+            cur.execute("""
+                INSERT INTO municipalities (id, name, prefecture, content, embedding, metadata)
+                VALUES (%s,%s,%s,%s,%s,%s)
+                ON CONFLICT (id) DO UPDATE
+                  SET content=EXCLUDED.content,
+                      embedding=EXCLUDED.embedding,
+                      metadata=EXCLUDED.metadata
+            """, (m["id"], m["name"], m["prefecture"], text, vec, json.dumps(m)))
 
-    conn.commit()
-    cur.close(); conn.close()
-    return {"indexed": len(data)}
+        conn.commit()
+        cur.close(); conn.close()
+        return {"indexed": len(data)}
+    except Exception as e:
+        return JSONResponse(status_code=500, content={"error": str(e), "detail": traceback.format_exc()})
 
 # ---------- チャット（RAG） ----------
 class ChatRequest(BaseModel):
@@ -90,6 +98,8 @@ def chat(req: ChatRequest):
     last_query = next(
         m["content"] for m in reversed(req.messages) if m["role"] == "user"
     )
+    print('')
+    ai = get_openai()
     q_vec = ai.embeddings.create(
         input=last_query, model="text-embedding-3-small"
     ).data[0].embedding
